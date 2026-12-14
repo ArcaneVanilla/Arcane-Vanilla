@@ -2,9 +2,9 @@
 
 | Website                   | Link                                           |
 |---------------------------|------------------------------------------------|
-| Discord | [NULL)
-| Code    | [https://github.com/ArcaneVanilla/Arcane-Vanilla)    |
-| Wiki    | [NULL) |
+| Discord | NULL
+| Code    | [[https://github.com/ArcaneVanilla/Arcane-Vanilla)](https://github.com/ArcaneVanilla/Arcane-Vanilla)    |
+| Wiki    | NULL |
 
 ## CONTRIBUTING
 Read the [contributing guide](.github/CONTRIBUTING.md) before opening a pull request.
