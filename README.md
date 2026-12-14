@@ -1,10 +1,10 @@
-# OCHRE VALLEY
+# ARCANE VANILLA
 
 | Website                   | Link                                           |
 |---------------------------|------------------------------------------------|
-| Discord | [https://discord.gg/qpf3BtBUXq](https://discord.gg/qpf3BtBUXq)
-| Code    | [https://github.com/Ochre-Valley/Ochre-Valley](https://github.com/Ochre-Valley/Ochre-Valley)    |
-| Wiki    | [https://ochrevalley.miraheze.org/wiki/Main_Page](https://ochrevalley.miraheze.org/wiki/Main_Page) |
+| Discord | [NULL)
+| Code    | [https://github.com/ArcaneVanilla/Arcane-Vanilla)    |
+| Wiki    | [NULL) |
 
 ## CONTRIBUTING
 Read the [contributing guide](.github/CONTRIBUTING.md) before opening a pull request.
