@@ -3,7 +3,7 @@
 | Website                   | Link                                           |
 |---------------------------|------------------------------------------------|
 | Discord | NULL
-| Code    | [[https://github.com/ArcaneVanilla/Arcane-Vanilla)](https://github.com/ArcaneVanilla/Arcane-Vanilla)    |
+| Code    | [https://github.com/ArcaneVanilla/Arcane-Vanilla](https://github.com/ArcaneVanilla/Arcane-Vanilla)    |
 | Wiki    | NULL |
 
 ## CONTRIBUTING
